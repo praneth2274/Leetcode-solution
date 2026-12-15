@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/praneth2274/Leetcode-solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/praneth2274/Leetcode-solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/praneth2274/Leetcode-solution/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/praneth2274/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/praneth2274/Leetcode-solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/praneth2274/Leetcode-solution/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/praneth2274/Leetcode-solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/praneth2274/Leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/praneth2274/Leetcode-solution/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/praneth2274/Leetcode-solution/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/praneth2274/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/praneth2274/Leetcode-solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/praneth2274/Leetcode-solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/praneth2274/Leetcode-solution/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/praneth2274/Leetcode-solution/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/praneth2274/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/praneth2274/Leetcode-solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/praneth2274/Leetcode-solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/praneth2274/Leetcode-solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -313,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/praneth2274/Leetcode-solution/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/praneth2274/Leetcode-solution/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/praneth2274/Leetcode-solution/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/praneth2274/Leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/praneth2274/Leetcode-solution/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/praneth2274/Leetcode-solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/praneth2274/Leetcode-solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
